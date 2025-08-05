@@ -336,8 +336,11 @@ body {
 }
 
 .box4{
+    height: 100%;
     padding: 0px;
     background-color: transparent;
+    display: flex;
+    flex-direction: column;
 }
 
 .box4 .box-content {
